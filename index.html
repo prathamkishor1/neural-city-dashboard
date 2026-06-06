@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neural City — Air Quality Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="logo-wrap">
+      <div class="logo">NEURAL CITY</div>
+      <div class="subtitle">Urban Air Quality Intelligence Platform</div>
+    </div>
+    <div class="date-box">Live Data</div>
+  </div>
+
+  <!-- KPI CARDS -->
+  <div class="cards">
+    <div class="card">
+      <h3>🌿 &nbsp;Cleanest City</h3>
+      <p id="cleanestCity" class="metric metric-green">—</p>
+    </div>
+    <div class="card">
+      <h3>🚨 &nbsp;Most Polluted</h3>
+      <p id="pollutedCity" class="metric metric-red">—</p>
+    </div>
+    <div class="card">
+      <h3>🏙 &nbsp;Cities Tracked</h3>
+      <p id="cityCount" class="metric metric-blue">—</p>
+    </div>
+    <div class="card">
+      <h3>📊 &nbsp;Average Score</h3>
+      <p id="avgScore" class="metric">—</p>
+    </div>
+  </div>
+
+  <!-- SEARCH -->
+  <div class="searchBox">
+    <input type="text" id="search" placeholder="Search city…">
+  </div>
+
+  <!-- GRID -->
+  <div class="dashboard-grid">
+
+    <div class="chart-box">
+      <h2>Top 10 Most Polluted Cities</h2>
+      <canvas id="aqiChart"></canvas>
+    </div>
+
+    <div class="insights">
+      <h2>🧠 &nbsp;AI Insights</h2>
+      <div class="insight">Pollution hotspots identified using CPCB station data across 262 monitored cities.</div>
+      <div class="insight">Compare cities and discover environmental trends across seasons and regions.</div>
+      <div class="insight">Real-time urban intelligence for citizens, researchers, and city planners.</div>
+    </div>
+
+  </div>
+
+  <!-- TABLE -->
+  <div class="table-container">
+    <h2>City Rankings</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>City</th>
+          <th>Pollution Score</th>
+          <th>Category</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
